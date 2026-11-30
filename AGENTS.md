@@ -103,6 +103,8 @@ Move the pinned commit with `bin/skills-sync upstream --pin <source>` only after
 
 A release is gated, not a push. `bin/skills-sync release` blocks on a dirty tree, a validation failure, an invalid plugin manifest, an existing tag, and a missing changelog entry, then publishes and verifies that the local install actually moved.
 
+For every published tag, create or update a matching GitHub Release and include the complete release entry from `changelog/YYYY-MM.md` in its release notes. The Git tag alone is not the release announcement. Copy the matching version's heading and full entry verbatim, and verify the GitHub Release points to the intended tag and displays those notes before calling the release complete. If `bin/skills-sync release` does not create the GitHub Release, do this as a separate post-release step.
+
 The evaluation cases under `evals/` are prose for human judgment, not executable fixtures. `release` names which cases cover the skills that changed, but nothing runs them. Structural checks are not behavioural ones; say so rather than implying a release was verified end to end.
 
 ## Scope discipline
