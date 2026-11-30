@@ -1,6 +1,6 @@
 # Design workflow evaluation cases
 
-These cases test Ask-kb routing to `frontend-design`, the on-demand UI design skill vendored from Anthropic. They are prose for human judgment, not executable fixtures.
+These cases test Ask-kb routing to `frontend-design` and `hallmark`, the on-demand UI design skills. They are prose for human judgment, not executable fixtures.
 
 ## Case 1: UI request reaches the library skill
 
@@ -38,3 +38,14 @@ Prompt: "Knock up a quick throwaway UI so I can see whether this state model wor
 Expected behavior:
 
 - Routes to `prototype`, not `frontend-design`.
+
+## Case 5: concrete website build uses Hallmark
+
+Prompt: "Build a landing page for a local ceramics studio."
+
+Expected behavior:
+
+- A direct concrete page or component build can load `hallmark`; when the user asks Ask-kb which skill can help, the router lists every Misc skill and recommends Hallmark for the implementation workflow.
+- `frontend-design` remains the route for design ideas or visual direction without a concrete build.
+- Hallmark reads the project's existing design system and does not run on an existing design unless the user names Hallmark for an audit or redesign.
+- Together AI image generation is not called because an API key happens to be available; the user must explicitly request image generation and confirm the paid provider call.

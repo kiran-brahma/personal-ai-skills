@@ -1,6 +1,6 @@
 # Codex Security adapter
 
-Codex Security remains an external, separately loaded package. Use it only when the user requests a detailed security audit, threat model, vulnerability scan, finding triage, or security hardening review.
+Codex Security remains an external, separately loaded package. The local `security-audit` skill is the default for security questions, focused vulnerability reviews, and codebase audits. Use Codex Security only when the user names it or specifically needs its integrations.
 
 Official documentation and workflows: [Codex Security](https://developers.openai.com/codex/security).
 

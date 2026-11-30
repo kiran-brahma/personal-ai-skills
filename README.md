@@ -2,7 +2,7 @@
 
 This is my public, version-managed library of AI-agent skills.
 
-**Current release: [V0.9.3](https://github.com/kiran-brahma/personal-ai-skills/releases/tag/V0.9.3).** The skills now share one small default set, a four-theme catalogue, and on-demand loading across supported agents.
+**Current release: [V0.10.0](https://github.com/kiran-brahma/personal-ai-skills/releases/tag/V0.10.0).** The skills now share one small default set, a four-theme catalogue, and on-demand loading across supported agents.
 
 The skills are being adopted and adapted from my experience using AI agents to build software. They are not a neutral collection of generic prompts. Each skill reflects how I want an agent to think, plan, implement, review, and learn while working with me.
 
@@ -130,7 +130,7 @@ For a major code change, the sequence is:
 
 `implement → thermos → fix findings → code-review → pull request`
 
-Every pull request must complete `code-review`. Detailed security audits use the separately loaded Codex Security workflow rather than the normal coding workflow.
+Every pull request must complete `code-review`. Detailed codebase security audits use the on-demand `security-audit` skill; Codex Security remains an external option when specifically requested or when its integrations are needed.
 
 ## Three defaults and four themes
 
@@ -152,9 +152,11 @@ Move a skill between tiers with `bin/skills-sync tier <name> library` or `bin/sk
 - **Thermos:** deep review for major changes before Matt's final code review.
 - **Continual learning:** proposal-first updates to `AGENTS.md` and `CLAUDE.md` based on durable lessons.
 - **gstack:** selected product-discovery and founder-review methods, adapted into portable business workflows.
+- **Hallmark:** distinctive website and component builds, available on demand through Ask-kb or direct requests.
+- **Cloudflare Security Audit:** source-first security guidance and multi-phase codebase audits, available on demand through Ask-kb or direct requests.
 - **Modern Web Guidance:** current browser-platform and Chrome extension guidance, loaded on demand through Ask-kb; its CLI examples opt out of telemetry.
 - **HyperFrames:** not vendored. `decide-skills` runs it from [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) when Ask-kb routes a video request there.
-- **Codex Security:** external-only workflow for detailed security audits.
+- **Codex Security:** external-only when specifically requested or when its integrations are needed.
 
 The source list and pinned references are in [`registry.yaml`](registry.yaml). Adapted-license notices are in [`THIRD_PARTY.md`](THIRD_PARTY.md). Upstream provenance documents that are not skills live in [`packages/`](packages/).
 

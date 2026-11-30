@@ -36,6 +36,7 @@ Software development, maintenance, and engineering workflows.
 - `principle-test-behavior-not-implementation` [explicit]: Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change. `library/principle-test-behavior-not-implementation/SKILL.md`
 - `prototype`: Build a throwaway prototype to answer a design question. Use to sanity-check a state model or logic, or explore what a UI should look like. `library/prototype/SKILL.md`
 - `retro` [explicit]: Conduct a retrospective on a coding session. `library/retro/SKILL.md`
+- `security-audit`: Find source-backed vulnerabilities in codebases. Use for security questions, focused reviews, or explicit audits and pen tests; not major-change review, use thermos. `library/security-audit/SKILL.md`
 - `setup-matt-pocock-skills` [explicit]: Configure this repo for the engineering skills: issue tracker, triage labels, domain doc layout. Run once before first use. `library/setup-matt-pocock-skills/SKILL.md`
 - `tdd`: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. `library/tdd/SKILL.md`
 - `thermo-nuclear-code-quality-review` [explicit]: Strict maintainability and structural-simplicity review of changed code in a major change: deep modules, fewer concepts, deletion opportunities. `library/thermo-nuclear-code-quality-review/SKILL.md`
@@ -86,6 +87,7 @@ Specialized workflows that do not fit Coding, Writing, or Productivity.
 
 - `ask-kb`: Route requests that may fit this skill library: show theme options, recommend a skill, and wait for the user's choice. `skills/ask-kb/SKILL.md`
 - `decide-skills` [explicit]: Find a named skill in this library, or recommend adding or building a skill when the user asks for that workflow. `library/decide-skills/SKILL.md`
-- `frontend-design`: Distinctive, intentional visual design for new or reshaped UI: aesthetic direction, type, layout, copy. Use for UI changes or ideas. Not for throwaway prototypes, use prototype. `library/frontend-design/SKILL.md`
+- `frontend-design`: Shape distinctive visual direction, typography, layout, and interface copy for UI ideas. For a concrete Hallmark page or component build, use hallmark; for throwaway prototypes, use prototype. `library/frontend-design/SKILL.md`
+- `hallmark`: Design and build website pages or components with Hallmark's themes and checks. Use for new UI builds or named Hallmark audits/redesigns; not design ideas, use frontend-design. `library/hallmark/SKILL.md`
 - `research`: Investigate a question against primary sources and capture findings as a Markdown file. Use to gather docs/API facts, or delegate reading legwork. `library/research/SKILL.md`
 - `wizard`: Generate an interactive bash wizard for steps only a human can do: provisioning, credentials, CI secrets, third-party dashboards, one-off cutovers. `library/wizard/SKILL.md`

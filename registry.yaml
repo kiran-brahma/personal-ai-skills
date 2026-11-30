@@ -91,6 +91,22 @@ sources:
     role: ui-design
     update_policy: Compare upstream skill text with the local trigger contract before adoption; keep the body verbatim unless a local adaptation is approved.
 
+  - id: hallmark
+    repository: https://github.com/nutlope/hallmark
+    reference: 04977e15f3dfd6ee4b74c887dac3eb52665d6c92
+    version: 2.0.0
+    license: MIT
+    role: website-design-and-review
+    update_policy: Re-review its prescriptive design gates, external image sources, optional paid image generation, browser capture, and any agent-specific tooling before updating.
+
+  - id: cloudflare-security-audit
+    repository: https://github.com/cloudflare/security-audit-skill
+    reference: c1c8a8c1471069fb0e188eeaff69b8e8db6564a8
+    version: unversioned
+    license: MIT
+    role: source-first-security-audit
+    update_policy: Re-review execution isolation, parallel-agent requirements, output handling, validators, and domain guidance before updating.
+
   - id: modern-web-guidance
     repository: https://github.com/GoogleChrome/modern-web-guidance
     reference: 2b4aa13a72dd47cd135b06ce5abfccd92e19b24f
@@ -185,10 +201,22 @@ packages:
     upstream_prefix: skills
     skills: [modern-web-guidance, chrome-extensions]
     adaptations: [library-tier, compact-router-descriptions, telemetry-disabled, lazy-dependency, bundled-guides-and-references]
+  - id: hallmark-design
+    source: hallmark
+    status: trial
+    upstream_prefix: skills/hallmark
+    skills: [hallmark]
+    adaptations: [on-demand-library, user-or-router-trigger, local-design-ideas-boundary, paid-image-generation-opt-in, no-agent-install-hooks, portable-frontmatter]
+  - id: cloudflare-security-audit
+    source: cloudflare-security-audit
+    status: trial
+    upstream_prefix: skills/security-audit
+    skills: [security-audit]
+    adaptations: [on-demand-library, source-first-evidence, explicit-full-audit-gate, sandbox-required-for-target-execution, needs-validation-when-controls-missing, output-path-permission-gate, default-detailed-audit-route]
 
 external_workflows:
   - id: codex-security
     source: openai-codex-security
     status: external-only
     reference: adapters/codex-security/README.md
-    trigger: Detailed security audit, threat model, vulnerability scan, finding triage, or hardening request.
+    trigger: Use only when the user names Codex Security or specifically needs its external integrations; default local security guidance and audits use security-audit.

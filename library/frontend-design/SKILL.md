@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: "Distinctive, intentional visual design for new or reshaped UI: aesthetic direction, type, layout, copy. Use for UI changes or ideas. Not for throwaway prototypes, use prototype."
+description: "Shape distinctive visual direction, typography, layout, and interface copy for UI ideas. For a concrete Hallmark page or component build, use hallmark; for throwaway prototypes, use prototype."
 license: Complete terms in LICENSE.txt
 ---
 

@@ -21,7 +21,8 @@ Pick the narrowest installed skill whose description matches the task, then read
 - **Matt Pocock workflow** (the foundation): the flow above, plus `tdd`, `diagnosing-bugs`, `triage`, `prototype`, `domain-modeling`, `codebase-design`, `improve-codebase-architecture`, `wayfinder`, `research`, `wizard`, `pr`, `retro`, `implement-spec`, and `ask-matt` for a tour of the flow.
 - **pstack lenses**: use one only for the specific task it improves; they supplement the flow, never replace it. Design and history: `architect`, `arena`, `how`, `why`, `blast-radius`, `interrogate`. Long or unattended runs: `show-me-your-work`, `recall`, `reflect`, `swarm`, and the verification-skill pair. Writing and language rules: `technical-writing`, `typescript-best-practices`.
 - **fallow** (TypeScript/JavaScript only, needs the `fallow` CLI): `fallow` for whole-project analysis, `fallow-review` for a diff. Both complement `code-review`.
-- **Thermos**: `thermos` runs both of its focused passes. A detailed security audit is a separate workflow: see [`adapters/codex-security/README.md`](../../adapters/codex-security/README.md).
+- **Security audit**: `security-audit` handles security questions, focused vulnerability reviews, and explicit codebase audits. It is a source-first audit and runs target code only inside its required OS-enforced sandbox; when those controls are unavailable, findings remain `needs_validation`. `fallow` surfaces static candidates for verification. Use the external Codex Security package only when the user specifically asks for it or needs its integrations.
+- **Thermos**: `thermos` runs its focused correctness/security and maintainability passes for major changes. It is not a substitute for a full codebase security audit.
 
 ## Outside coding
 

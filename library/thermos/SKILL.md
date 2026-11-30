@@ -15,4 +15,4 @@ Use this gate for major changes: cross-system or cross-module work, data-model o
 3. Synthesize findings by priority, keeping correctness/security/devex findings distinct from maintainability findings.
 4. Fix all material findings and rerun the affected verification. Load `thermo-nuclear-review`, `thermo-nuclear-code-quality-review`, and `code-review` through Ask-kb's index. Do not proceed to Matt’s `code-review` with unresolved material Thermos findings.
 
-Thermos is a major-change review gate, not a substitute for the final two-axis spec-and-standards review. Detailed security audits use the external Codex Security workflow.
+Thermos is a major-change review gate, not a substitute for the final two-axis spec-and-standards review or a detailed codebase security audit. Route detailed audits to `security-audit`; use Codex Security only when the user specifically requests that external package or its integrations.
