@@ -2,7 +2,7 @@
 
 This is my public, version-managed library of AI-agent skills.
 
-**Current release: [V0.9.2](https://github.com/kiran-brahma/personal-ai-skills/releases/tag/V0.9.2).** The skills now share one small default set, a four-theme catalogue, and on-demand loading across supported agents.
+**Current release: [V0.9.3](https://github.com/kiran-brahma/personal-ai-skills/releases/tag/V0.9.3).** The skills now share one small default set, a four-theme catalogue, and on-demand loading across supported agents.
 
 The skills are being adopted and adapted from my experience using AI agents to build software. They are not a neutral collection of generic prompts. Each skill reflects how I want an agent to think, plan, implement, review, and learn while working with me.
 
@@ -152,6 +152,7 @@ Move a skill between tiers with `bin/skills-sync tier <name> library` or `bin/sk
 - **Thermos:** deep review for major changes before Matt's final code review.
 - **Continual learning:** proposal-first updates to `AGENTS.md` and `CLAUDE.md` based on durable lessons.
 - **gstack:** selected product-discovery and founder-review methods, adapted into portable business workflows.
+- **Modern Web Guidance:** current browser-platform and Chrome extension guidance, loaded on demand through Ask-kb; its CLI examples opt out of telemetry.
 - **HyperFrames:** not vendored. `decide-skills` runs it from [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) when Ask-kb routes a video request there.
 - **Codex Security:** external-only workflow for detailed security audits.
 

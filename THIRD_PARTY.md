@@ -32,6 +32,12 @@ Copyright (c) Anthropic, PBC
 
 The `frontend-design` skill is distributed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0); the full terms are in `library/frontend-design/LICENSE.txt`. The body is vendored verbatim. Only the description was shortened to fit this repository's trigger budget, and the skill sits in the on-demand library tier.
 
+## Google Chrome Modern Web Guidance
+
+Source: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance), commit `2b4aa13a72dd47cd135b06ce5abfccd92e19b24f`, plugin version `1.0.2`.
+
+The skills and Chrome extension references are distributed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0); full terms are in each skill's `LICENSE`. The modern web guide documents are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See each skill's `CREDITS.md` for scope and local adaptations. Both skills remain in the on-demand library. The modern web skill's CLI examples disable telemetry; the Chrome extension skill loads Modern Web Guidance only for its Prompt API branch.
+
 ## MIT License
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:

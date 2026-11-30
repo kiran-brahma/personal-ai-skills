@@ -12,6 +12,7 @@ Software development, maintenance, and engineering workflows.
 - `arena` [explicit]: Spawn parallel candidates at one task, pick a base, graft in the losers' strongest parts. Use when a single attempt would lock in the wrong shape. `library/arena/SKILL.md`
 - `ask-matt` [explicit]: Ask which skill or flow fits your situation. A router over the skills in this repo. `library/ask-matt/SKILL.md`
 - `blast-radius` [explicit]: Find what a change could break beyond its diff, and prove safety by running real code. Use for 'what could this break' or a diff you don't trust. `library/blast-radius/SKILL.md`
+- `chrome-extensions`: Build, debug, or publish Chrome extensions with Manifest V3. Use for extension APIs, manifests, and store prep; for ordinary web UI, use modern-web-guidance. `library/chrome-extensions/SKILL.md`
 - `code-review`: Review changes since a commit, branch, tag, or merge-base: repo standards and spec match. Use for 'review this branch/PR' or 'review since X'. `library/code-review/SKILL.md`
 - `codebase-design`: Deep-module vocabulary for designing or improving a module interface, placing a seam, or making code more testable. `library/codebase-design/SKILL.md`
 - `coding`: Route software-development work to the most relevant focused skill: planning, implementation, debugging, review, testing, release. `library/coding/SKILL.md`
@@ -30,6 +31,7 @@ Software development, maintenance, and engineering workflows.
 - `improve-codebase-architecture` [explicit]: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. `library/improve-codebase-architecture/SKILL.md`
 - `interrogate` [explicit]: Adversarial multi-model review: reviewers challenge changes from independent angles. Use for 'stress test', 'find blind spots', 'tear apart'. `library/interrogate/SKILL.md`
 - `maintain-verification-skill` [explicit]: Audit a project's verification skill and feature map against real behavior, returning at most one PR of proven corrections. `library/maintain-verification-skill/SKILL.md`
+- `modern-web-guidance`: Find current guidance for web-platform APIs and HTML/CSS/JS implementation. Use for browser UI/API changes; for visual art direction, use frontend-design. `library/modern-web-guidance/SKILL.md`
 - `pr`: Use when writing a PR body. `library/pr/SKILL.md`
 - `principle-test-behavior-not-implementation` [explicit]: Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change. `library/principle-test-behavior-not-implementation/SKILL.md`
 - `prototype`: Build a throwaway prototype to answer a design question. Use to sanity-check a state model or logic, or explore what a UI should look like. `library/prototype/SKILL.md`
