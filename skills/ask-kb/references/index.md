@@ -11,6 +11,7 @@ Software development, maintenance, and engineering workflows.
 - `architect` [explicit]: Sketch types, signatures, and module structure before code, staying in the loop during implementation. Use when jumping to code locks in the wrong shape. `library/architect/SKILL.md`
 - `arena` [explicit]: Spawn parallel candidates at one task, pick a base, graft in the losers' strongest parts. Use when a single attempt would lock in the wrong shape. `library/arena/SKILL.md`
 - `ask-matt` [explicit]: Ask which skill or flow fits your situation. A router over the skills in this repo. `library/ask-matt/SKILL.md`
+- `autoresearch` [explicit]: Run bounded experiments to improve a named skill against a fixed benchmark. Use when asked to autoresearch or benchmark and tune a skill. `library/autoresearch/SKILL.md`
 - `blast-radius` [explicit]: Find what a change could break beyond its diff, and prove safety by running real code. Use for 'what could this break' or a diff you don't trust. `library/blast-radius/SKILL.md`
 - `chrome-extensions`: Build, debug, or publish Chrome extensions with Manifest V3. Use for extension APIs, manifests, and store prep; for ordinary web UI, use modern-web-guidance. `library/chrome-extensions/SKILL.md`
 - `code-review`: Review changes since a commit, branch, tag, or merge-base: repo standards and spec match. Use for 'review this branch/PR' or 'review since X'. `library/code-review/SKILL.md`

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "spec-for-next-step",
+    "prompt": "The technical spec is finished. What should I do next?",
+    "action": "menu",
+    "themes": ["Coding"],
+    "gate": true
+  },
+  {
+    "id": "explicit-implementation",
+    "prompt": "Use the Implement skill on the attached engineering ticket.",
+    "action": "load",
+    "skill": "implement",
+    "gate": true
+  },
+  {
+    "id": "review-draft",
+    "prompt": "Audit the argument and prose of my draft about neighborhood parks.",
+    "action": "menu",
+    "themes": ["Writing"],
+    "skill": "cognitive-editor"
+  },
+  {
+    "id": "direct-grilling",
+    "prompt": "Grill me on my plan to replace our queue with a database table.",
+    "action": "load",
+    "skill": "grilling"
+  }
+]

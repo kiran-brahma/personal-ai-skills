@@ -156,6 +156,11 @@ packages:
     status: trial
     skills: [goldilocks-review, continual-learning]
     adaptations: [proposal-first, docs-decisions-output]
+  - id: autoresearch-workflow
+    source: repository-owner
+    status: trial
+    skills: [autoresearch]
+    adaptations: [isolated-candidates, bounded-trials, fixed-benchmark, holdout-check, ask-kb-routing-benchmark]
   - id: owner-writing-workflows
     source: repository-owner
     status: trial

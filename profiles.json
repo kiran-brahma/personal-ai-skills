@@ -4,7 +4,7 @@
     {
       "name": "Coding",
       "summary": "Software development, maintenance, and engineering workflows.",
-      "skills": ["architect", "arena", "ask-matt", "blast-radius", "chrome-extensions", "code-review", "codebase-design", "coding", "create-verification-skill", "correct", "diagnosing-bugs", "domain-modeling", "fallow", "fallow-review", "goldilocks-review", "grill-with-docs", "handoff", "how", "implement", "implement-spec", "improve-codebase-architecture", "interrogate", "maintain-verification-skill", "modern-web-guidance", "pr", "principle-test-behavior-not-implementation", "prototype", "retro", "security-audit", "setup-matt-pocock-skills", "tdd", "thermo-nuclear-code-quality-review", "thermo-nuclear-review", "thermos", "to-spec", "to-tickets", "triage", "typescript-best-practices", "wayfinder", "why"]
+      "skills": ["architect", "arena", "ask-matt", "autoresearch", "blast-radius", "chrome-extensions", "code-review", "codebase-design", "coding", "create-verification-skill", "correct", "diagnosing-bugs", "domain-modeling", "fallow", "fallow-review", "goldilocks-review", "grill-with-docs", "handoff", "how", "implement", "implement-spec", "improve-codebase-architecture", "interrogate", "maintain-verification-skill", "modern-web-guidance", "pr", "principle-test-behavior-not-implementation", "prototype", "retro", "security-audit", "setup-matt-pocock-skills", "tdd", "thermo-nuclear-code-quality-review", "thermo-nuclear-review", "thermos", "to-spec", "to-tickets", "triage", "typescript-best-practices", "wayfinder", "why"]
     },
     {
       "name": "Writing",

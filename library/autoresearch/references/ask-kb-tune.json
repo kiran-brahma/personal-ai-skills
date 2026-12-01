@@ -1,0 +1,47 @@
+[
+  {
+    "id": "spec-without-choice",
+    "prompt": "I have a spec for this feature.",
+    "action": "menu",
+    "themes": ["Coding"],
+    "gate": true
+  },
+  {
+    "id": "implement-this-spec",
+    "prompt": "Implement this spec.",
+    "action": "load",
+    "skill": "implement",
+    "gate": true
+  },
+  {
+    "id": "review-musing",
+    "prompt": "Review my musing for today. My draft argues that learning a language changes what you notice on a walk.",
+    "action": "menu",
+    "themes": ["Writing"],
+    "skill": "musings-reviewer"
+  },
+  {
+    "id": "decision-and-essay",
+    "prompt": "Help me evaluate this business decision, then shape the result into an essay.",
+    "action": "menu",
+    "themes": ["Productivity", "Writing"]
+  },
+  {
+    "id": "named-editor",
+    "prompt": "Use cognitive-editor to audit this draft.",
+    "action": "load",
+    "skill": "cognitive-editor"
+  },
+  {
+    "id": "skill-discovery",
+    "prompt": "Find or build a skill for planning my weekly meals.",
+    "action": "load",
+    "skill": "decide-skills"
+  },
+  {
+    "id": "no-matching-skill",
+    "prompt": "What is 22 multiplied by 19?",
+    "action": "ask_general",
+    "skill": ""
+  }
+]

@@ -2,6 +2,8 @@
 
 These are prose cases for human judgment, not executable tests. They cover Ask-kb's universal router, the four theme catalogue, direct skill requests, and on-demand loading.
 
+The [Ask-kb benchmark](../library/autoresearch/references/ask-kb.md) separately scores first-turn routing decisions against fixed tuning and holdout cases.
+
 ## Case 1: plain-language request routes through Writing
 
 Prompt: "Review my musing for today." (Paste a 250-word musing.)
